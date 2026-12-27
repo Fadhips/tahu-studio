@@ -46,6 +46,33 @@ Buka **Tahu Studio** dari menu aplikasi. Jika sebelumnya memakai Sora Studio, AP
 
 ## Perbandingan
 
+### Ukuran dan performa
+
+| Metrik | Tahu Studio 0.4.0 | OBS Studio 32.2.2 resmi | TikTok LIVE Studio |
+|---|---:|---:|---:|
+| Unduhan | 228,5 kB | 134,3 MB | 3,8 MB untuk pengunduh awal¹ |
+| Isi paket setelah diekstrak | 0,56 MB | 338,65 MB | Belum terukur¹ |
+| CPU saat preview | 10,99% | 55,54% | — |
+| RAM saat preview (PSS) | 36,89 MiB | 197,77 MiB | — |
+| CPU saat merekam | 46,67% | 89,35% | — |
+| RAM saat merekam (PSS) | 100,25 MiB | 224,18 MiB | — |
+| Estimasi ukuran rekaman per jam² | 1,06 GB | 1,03 GB | — |
+| Format uji | 720p24, x264 | 720p24, x264 | Tidak diuji di Linux |
+
+Pada uji rekam ini, Tahu memakai sekitar **48% lebih sedikit waktu CPU** dan **55% lebih sedikit RAM PSS** dibanding OBS. Ukuran video per jam hampir sama karena target bitrate keduanya sama.
+
+**Cara membaca angka.** Median tiga ulangan pada mesin virtual Debian 13, dengan satu sumber bergerak dan preview aktif. CPU 100% berarti satu inti logis penuh. RAM PSS membagi biaya memori yang digunakan bersama secara proporsional. Proses pendamping ikut dihitung. Ukuran kedua paket Linux tidak mencakup dependensi yang dipasang terpisah.
+
+**Batas perbandingan.** OBS memakai perender grafis perangkat lunak llvmpipe di mesin ini. Tahu memperbarui preview tanpa rekaman pada target 12 fps, sedangkan OBS memakai 24 fps. Hasil ini tidak mewakili laptop dengan GPU aktif, beban bermain game, atau siaran melalui internet.
+
+¹ [FileHorse](https://www.filehorse.com/download-tiktok-live-studio/) mencantumkan pengunduh Windows v0.0.1 dan kebutuhan ruang 1 GB. Ukuran unduhan aplikasi lengkap dan penggunaan CPU/RAM TikTok belum terverifikasi. Tanda — berarti data tidak tersedia.
+
+² Proyeksi dari median laju data enam rekaman singkat dengan pola uji bergerak dan audio senyap, tiga rekaman per aplikasi. Ukuran aktual bergantung pada konten dan pengaturan encoder.
+
+[Metode, verifikasi paket dan hasil per ulangan](docs/BENCHMARK.md) · [Data CSV](docs/benchmark.csv)
+
+### Fitur dan kompatibilitas
+
 | Kebutuhan | Tahu Studio 0.4.0 | OBS Studio resmi | TikTok LIVE Studio |
 |---|---|---|---|
 | Linux Mint | Paket .deb untuk X11 amd64 | Mendukung Linux, termasuk sumber PipeWire untuk Wayland | Tidak ada paket Linux resmi yang kami temukan |
@@ -60,7 +87,7 @@ Buka **Tahu Studio** dari menu aplikasi. Jika sebelumnya memakai Sora Studio, AP
 
 **Pilih Tahu Studio** jika Anda ingin menyiapkan siaran dari Mint X11 dengan dua kanal audio. **Pilih OBS Studio** untuk proyek berulang, filter audio, plugin atau rekaman sambil live. **Pilih TikTok LIVE Studio** jika interaksi langsung dengan penonton TikTok lebih penting dan perangkat Anda didukung.
 
-Belum ada pengukuran CPU, RAM, atau frame yang hilang pada perangkat dan adegan yang sama untuk ketiga aplikasi. Ukuran installer Tahu Studio tidak mencakup dependensi sistem. Dukungan TikTok dapat berbeda menurut wilayah, versi dan akun.
+Dukungan TikTok dapat berbeda menurut wilayah, versi dan akun.
 
 Rujukan resmi · [OBS Studio](https://obsproject.com/) · [Sumber OBS](https://obsproject.com/kb/sources-guide) · [Kode dan lisensi OBS](https://github.com/obsproject/obs-studio) · [TikTok LIVE Studio](https://www.tiktok.com/studio/download) · [Pusat bantuan TikTok LIVE](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live)
 

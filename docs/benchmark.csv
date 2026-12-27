@@ -1,0 +1,13 @@
+aplikasi,mode,ulangan,durasi_s,cpu_pct_satu_core,pss_MiB,rss_MiB,proses
+Tahu,preview,1,4.003,10.74,34.51,70.17,tahu-studio
+Tahu,preview,2,4.005,11.74,36.89,72.31,tahu-studio
+Tahu,preview,3,4.003,10.99,40.24,74.62,tahu-studio
+Tahu,record,1,10.011,49.95,99.86,149.45,tahu-studio + ffmpeg
+Tahu,record,2,10.057,44.15,102.26,151.84,tahu-studio + ffmpeg
+Tahu,record,3,10.006,46.67,100.25,149.22,tahu-studio + ffmpeg
+OBS,preview,1,4.015,55.54,185.46,229.09,obs
+OBS,preview,2,4.008,56.14,197.77,241.58,obs
+OBS,preview,3,4.007,53.15,208.3,252.11,obs
+OBS,record,1,10.006,89.35,224.18,281.35,obs + obs-ffmpeg-mux
+OBS,record,2,10.01,90.11,224.61,281.45,obs + obs-ffmpeg-mux
+OBS,record,3,10.013,86.69,222.07,279.41,obs + obs-ffmpeg-mux
