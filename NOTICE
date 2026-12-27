@@ -1,0 +1,13 @@
+Tahu Studio 0.4.0
+Distributed under the GNU General Public License version 2 (see LICENSE).
+
+Portions from OBS-Studio-Rust, copyright their respective OBS Project and
+OBS-Studio-Rust contributors, under GPL version 2.
+https://github.com/obs-rust/obs-studio/tree/6e9706fa87a6b5eaa798cda101ebfca714b5f21a
+src/bounds.rs from rust/obs-scene/src/bounds.rs, adapted 2026-12-27 to
+use a local Vec2 in place of obs_graphics::vec2::Vec2.
+src/fader.rs and src/curves.rs from rust/obs-audio-controls/src/ (same
+algorithms and interfaces, formatted for this crate). The audio conversions
+and constants used here are implemented in src/main.rs.
+Original Sora Live 0.2 portions are also available under LICENSE-Sora.
+This independently developed GTK application has no affiliation with OBS or TikTok.

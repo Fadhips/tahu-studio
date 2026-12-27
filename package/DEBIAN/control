@@ -1,0 +1,11 @@
+Package: tahu-studio
+Version: 0.4.0
+Architecture: amd64
+Conflicts: sora-live
+Replaces: sora-live
+Maintainer: Fadhips <Fadhips@users.noreply.github.com>
+Section: video
+Priority: optional
+Depends: libc6 (>= 2.34), libgcc-s1, libgtk-3-0 (>= 3.22) | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, ffmpeg (>= 7:4.4), pulseaudio-utils, xdg-utils, x11-utils, x11-xserver-utils, libxcomposite1, libx11-6, libcairo2, zenity
+Description: Tahu Studio - live composition for X11
+ Lightweight Rust GUI for RTMP streaming and local test recording.

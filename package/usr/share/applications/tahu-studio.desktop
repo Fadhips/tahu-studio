@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Tahu Studio
+Comment=Studio siaran dengan adegan, monitor, game dan webcam
+Exec=/usr/bin/tahu-studio
+Icon=tahu-studio
+Terminal=false
+Categories=AudioVideo;Video;Recorder;
+StartupWMClass=Tahu-studio
