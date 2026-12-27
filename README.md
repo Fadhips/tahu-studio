@@ -26,7 +26,7 @@ Tangkapan layar asli ketika merekam jendela pola fraktal. Garis merah menandai s
 
 ## Instalasi
 
-Unduh [tahu-studio_0.4.0_amd64.deb](https://github.com/Fadhips/tahu-studio/releases/download/v0.4.0/tahu-studio_0.4.0_amd64.deb). Buka terminal di folder unduhan dan jalankan
+Unduh [tahu-studio_0.4.0_amd64.deb](https://raw.githubusercontent.com/Fadhips/tahu-studio/refs/heads/downloads/v0.4.0/tahu-studio_0.4.0_amd64.deb). Buka terminal di folder unduhan dan jalankan
 
 ```bash
 sudo apt install ./tahu-studio_0.4.0_amd64.deb
